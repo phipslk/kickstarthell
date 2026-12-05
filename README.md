@@ -43,7 +43,7 @@ Wer schafft es, ohne zu sterben?
 Spiel und Grafik: **Philipp Lonke**
 Titelbild: **Kay Pirinha**
 
-Musik, sieben ProTracker-Module:
+Musik, acht ProTracker-Module:
 
 | | |
 |---|---|
@@ -51,6 +51,7 @@ Musik, sieben ProTracker-Module:
 | *Out On A Limb* — 4-mat | Räume 1–9 |
 | *helvedes s0d* — curt cool | ab Raum 10 |
 | *it was future then* — curt cool | ab Raum 20 |
+| *amiga memories* — 4-mat | ab Raum 30 |
 | *Mountains* — 4-mat | ab Raum 40 |
 | *chiptune no. 137* — curt cool | Geschafft-Bildschirm |
 | *the real thing* — curt cool | Bestenliste |
@@ -105,7 +106,7 @@ Who can do it without dying?
 Game and graphics: **Philipp Lonke**
 Title picture: **Kay Pirinha**
 
-Music, seven ProTracker modules:
+Music, eight ProTracker modules:
 
 | | |
 |---|---|
@@ -113,6 +114,7 @@ Music, seven ProTracker modules:
 | *Out On A Limb* — 4-mat | rooms 1–9 |
 | *helvedes s0d* — curt cool | from room 10 |
 | *it was future then* — curt cool | from room 20 |
+| *amiga memories* — 4-mat | from room 30 |
 | *Mountains* — 4-mat | from room 40 |
 | *chiptune no. 137* — curt cool | well done screen |
 | *the real thing* — curt cool | highscore list |
